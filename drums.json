@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "version": "Initial empty drum patterns",
+  "padLabels": ["Tom 1","Tom 2","Crash","Cymbal (ride)","Kick","Snare","Hi-hat closed","Hi-hat open"],
+  "unusedPads": [],
+  "patterns": {}
+}
