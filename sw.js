@@ -1,10 +1,10 @@
-// V5 shell update: preserve existing offline copies and localStorage queues.
+// V6 shell update: preserve existing offline copies and localStorage queues.
 // Reuse v1's scope-specific cache so existing concert copies survive the upgrade.
 const CACHE='soc-offline-v1:'+new URL(self.registration.scope).pathname;
 const FILES=['index.html','concert.json','poster.webp','manifest.webmanifest','icon-192.png','icon-512.png','drums.json'];
 const path=n=>new URL(n,self.registration.scope).href;
 async function network(request,ms=2300){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(request,{cache:'no-store',signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);let body=await r.arrayBuffer(),headers=new Headers(r.headers);headers.delete('content-encoding');headers.delete('content-length');return new Response(body,{status:r.status,headers});}finally{clearTimeout(t);}}
-// Data is committed only by a V5 page after full Core/DrumCore validation.
+// Data is committed only by a V6 page after full Core/DrumCore validation.
 // The worker serves that validated copy immediately, then offers fresh Pages data
 // to the page; a malformed response cannot replace a known-good offline file.
 async function update(request,key){const response=await network(request);const c=await caches.open(CACHE);const file=key===path('concert.json')?'concert.json':key===path('drums.json')?'drums.json':'';if(file){const d=await response.clone().json();if(!d||d.schema!==1||(file==='concert.json'?!Array.isArray(d.performances):!d.patterns||typeof d.patterns!=='object'||Array.isArray(d.patterns)))throw Error('Invalid data');for(const client of await self.clients.matchAll({type:'window',includeUncontrolled:true}))client.postMessage({type:'PAGES_DATA',file,data:d});return response;}await c.put(key,response.clone());return response;}
