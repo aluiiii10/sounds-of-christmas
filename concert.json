@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "version": "Demo · replace before concert",
+  "demo": true,
+  "performances": [
+    {"id":"opening","title":"Opening performance","languages":"English","source":"KEY: E\nBPM: 80\nTIME: 4/4\n# Intro\n[E] [A] [C#m7] [B]\nNote: 4 bars, piano only\n# Verse\n[E]A light shines [A]through the night\nS1: [C#m7]We sing with [B]joy tonight\n# Chorus x2\n[E]Come and sing [~B/D#][C#m7]together\n[A]Let our voices [B]rise\nNote: Full band, stop on 4"},
+    {"id":"mashup","title":"Multilingual Christmas Mashup","languages":"Tamil · Hindi · Malayalam · English","source":"KEY: E\nBPM: 90\nTIME: 4/4\n# Intro\n[E] [A] [C#m7] [B]\nNote: 4 bars, piano only\nSONG: Tamil example\n# Verse\n[E]உமது அன்பு [A]என்றும் நிலைக்கும்\nS1: [C#m7]என் இதயம் [B]பாடும்\nSONG: Hindi example\nKEY: G\n# Chorus x2\n[G]तेरा प्यार [C]सदा रहेगा\nS2+S3: [Em7]हर एक पल [D]तेरे साथ\nNote: Second time, full band\n# Transition\n[G] [~D/F#] [Em7] [D]\nNote: Drums build · stop on 4\nSONG: Malayalam example\nKEY: A\nBPM: 100\n# Verse\n[A]നിന്റെ സ്നേഹം [D]എന്നും നിലനിൽക്കും\n[F#m7]എന്റെ ഹൃദയം [E]പാടും\nSONG: English example\nKEY: Bb\n# Finale x2\n[Bb]We stand [Eb]together\n[Gm7]Let our voices [F]rise\nNote: All voices · hold final chord"}
+  ]
+}
