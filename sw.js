@@ -1,3 +1,4 @@
+// V3 shell update: preserve existing offline copies.
 // Reuse v1's scope-specific cache so existing concert copies survive the upgrade.
 const CACHE='soc-offline-v1:'+new URL(self.registration.scope).pathname;
 const FILES=['index.html','concert.json','poster.webp','manifest.webmanifest','icon-192.png','icon-512.png'];
@@ -10,7 +11,8 @@ self.addEventListener('install',event=>{event.waitUntil(prime().then(()=>self.sk
 self.addEventListener('activate',event=>{event.waitUntil(self.clients.claim().then(notify));});
 self.addEventListener('message',event=>{if(event.data?.type==='PRIME_MISSING')event.waitUntil((async()=>{const c=await caches.open(CACHE);await Promise.allSettled(FILES.map(async n=>{if(!await c.match(path(n)))await update(path(n),path(n));}));await notify();})());});
 self.addEventListener('fetch',event=>{
- const req=event.request,url=new URL(req.url);if(req.method!=='GET'||!url.href.startsWith(self.registration.scope)||url.origin!==self.location.origin)return;
+ const req=event.request,url=new URL(req.url);if(url.hostname==='api.github.com')return; // Never intercept authenticated API requests.
+ if(req.method!=='GET'||!url.href.startsWith(self.registration.scope)||url.origin!==self.location.origin)return;
  // Explicit refresh never returns stale data; the page validates before committing.
  if(url.searchParams.has('refresh')){event.respondWith(network(req,5000).catch(()=>Response.error()));return;}
  const name=req.mode==='navigate'?'index.html':FILES.find(n=>url.pathname===new URL(path(n)).pathname);if(!name)return;
