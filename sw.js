@@ -1,10 +1,13 @@
-// V3 shell update: preserve existing offline copies.
+// V4 shell update: preserve existing offline copies.
 // Reuse v1's scope-specific cache so existing concert copies survive the upgrade.
 const CACHE='soc-offline-v1:'+new URL(self.registration.scope).pathname;
-const FILES=['index.html','concert.json','poster.webp','manifest.webmanifest','icon-192.png','icon-512.png'];
+const FILES=['index.html','concert.json','poster.webp','manifest.webmanifest','icon-192.png','icon-512.png','drums.json'];
 const path=n=>new URL(n,self.registration.scope).href;
 async function network(request,ms=2300){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms);try{const r=await fetch(request,{cache:'no-store',signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);let body=await r.arrayBuffer(),headers=new Headers(r.headers);headers.delete('content-encoding');headers.delete('content-length');return new Response(body,{status:r.status,headers});}finally{clearTimeout(t);}}
-async function update(request,key){const response=await network(request);if(key===path('concert.json')){const d=await response.clone().json();if(d.schema!==1||!Array.isArray(d.performances))throw Error('Invalid concert data');}const c=await caches.open(CACHE);await c.put(key,response.clone());return response;}
+// Data is committed only by a V4 page after full Core/DrumCore validation.
+// The worker serves that validated copy immediately, then offers fresh Pages data
+// to the page; a malformed response cannot replace a known-good offline file.
+async function update(request,key){const response=await network(request);const c=await caches.open(CACHE);const file=key===path('concert.json')?'concert.json':key===path('drums.json')?'drums.json':'';if(file){const d=await response.clone().json();if(!d||d.schema!==1||(file==='concert.json'?!Array.isArray(d.performances):!d.patterns||typeof d.patterns!=='object'||Array.isArray(d.patterns)))throw Error('Invalid data');for(const client of await self.clients.matchAll({type:'window',includeUncontrolled:true}))client.postMessage({type:'PAGES_DATA',file,data:d});return response;}await c.put(key,response.clone());return response;}
 async function prime(){await Promise.allSettled(FILES.map(n=>update(path(n),path(n))));}
 async function notify(){for(const client of await self.clients.matchAll({type:'window',includeUncontrolled:true}))client.postMessage({type:'CACHE_UPDATED'});}
 self.addEventListener('install',event=>{event.waitUntil(prime().then(()=>self.skipWaiting()));});
