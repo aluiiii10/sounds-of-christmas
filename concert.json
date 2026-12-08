@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "Updated 2026-12-08T07:05:19.197Z",
+  "version": "Updated 2026-12-08T07:10:43.797Z",
   "demo": false,
   "performances": [
     {
@@ -13,7 +13,7 @@
       "id": "p-5473096d-bdb9-483e-9657-b23cf5abe409",
       "title": "Jehovah",
       "languages": "English",
-      "source": "KEY: G\n# Intro\nBPM: 120\nSECTION-ID: s-WyIiLCJJbnRybyIsMF0\nNote: Guitar + Drums · 4 bars\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDBd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDBd\nNote: Keys + Bass + Drums + Guitar\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Verse 1\nSECTION-ID: s-WyIiLCJWZXJzZSAxIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDFd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDFd\nNote: Bass + Drums\n\n# Verse 2\nSECTION-ID: s-WyIiLCJWZXJzZSAyIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDJd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Outro\nSECTION-ID: s-WyIiLCJPdXRybyIsMF0\nNote: Ending to be decided"
+      "source": "KEY: G\n# Intro\nBPM: 120\nSECTION-ID: s-WyIiLCJJbnRybyIsMF0\nNote: Guitar + Drums · 4 bars\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDBd\nJehovah, [4]You are the most high[1]\n[5]You are the most high [6m](x2)\nJehovah [4]yee.[1]..\nJehovah [5]ahhh[6m].. (x2)\n[1]Je[7]ho[7b]vah,[4] You are the most [1]high\n[5]You are the most hig[6m]h (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDBd\nNote: Keys + Bass + Drums + Guitar\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Verse 1\nSECTION-ID: s-WyIiLCJWZXJzZSAxIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDFd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDFd\nNote: Bass + Drums\n\n# Verse 2\nSECTION-ID: s-WyIiLCJWZXJzZSAyIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDJd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Outro\nSECTION-ID: s-WyIiLCJPdXRybyIsMF0\nNote: Ending to be decided"
     }
   ]
 }
