@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "Updated 2026-12-08T07:03:22.438Z",
+  "version": "Updated 2026-12-08T07:03:55.817Z",
   "demo": false,
   "performances": [
     {
@@ -8,6 +8,12 @@
       "title": "Every Praise, Because He Lives",
       "languages": "English",
       "source": "KEY: C\n# Verse 1\nSECTION-ID: s-WyIiLCJWZXJzZSAxIiwwXQ\n[C]Every praise is to our God\nEv[Am]ery word of worship with one accord\n[Em]E[F]very praise, [G]every prais[G/C]e is  to o[C]ur Go[F]d   [G]    [C]\n \n# Verse 2\nSECTION-ID: s-WyIiLCJWZXJzZSAyIiwwXQ\n[C]Sing Hallelujah t[Bdim]o our God\nG[Am]lory Hallelujah un[Em7]to our God\nE[C]very praise, [Bdim]every praise is t[Am]o our God  [Amaj]    \n\n# Instrumental\nSECTION-ID: s-WyIiLCJJbnN0cnVtZW50YWwiLDBd\nF - G - A - B\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDBd\n[C]Because He lives[C7], I can face [F]tomorrow,\nBecause He [C]lives, all fear is [G]gone;\nBecause I [C]kn[Dm]ow[Em] He holds the [F]future,\nAnd life is [C]worth the living,\n[Bdim]Just because He [Fsus4]lives!\n\n# Instrumental\n\n\n# Verse 1\nSECTION-ID: s-WyIiLCJWZXJzZSAxIiwxXQ\n[C]God sent His son, they called Him, [F]Jesus;\nHe came to [C]love, heal and [G]forgive;[G7]\nHe lived and [C]di[Bdim]ed to[Bb7] buy[A] my [Dm]pardon,\nAn empty [C]grave is there to [G]prove my Savior [C]lives!\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDFd\n[C]Because He lives[C7], I can face [F]tomorrow,\nBecause He [C]lives, all fear is [Bb]gone;\nBecause I [C]kn[F]ow[C] He holds the [F]future,\nAnd life is [C]worth the living,\n[G] [C]\nJust because He lives! [2]\n\n#Outro (Joel Bro)\nAnd life is [F]worth the living,\n[G]Just because He [G#]live[A#]s! [C]"
+    },
+    {
+      "id": "p-5473096d-bdb9-483e-9657-b23cf5abe409",
+      "title": "Jehovah",
+      "languages": "English",
+      "source": "KEY: G\n# Intro\nSECTION-ID: s-WyIiLCJJbnRybyIsMF0\nNote: Guitar + Drums · 4 bars\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDBd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDBd\nNote: Keys + Bass + Drums + Guitar\n[C] [G] [D] [Em]\n[C] [Em] [D] [G]\n\n# Verse 1\nSECTION-ID: s-WyIiLCJWZXJzZSAxIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDFd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Interlude\nSECTION-ID: s-WyIiLCJJbnRlcmx1ZGUiLDFd\nNote: Bass + Drums\n\n# Verse 2\nSECTION-ID: s-WyIiLCJWZXJzZSAyIiwwXQ\nJehovah Nissi\nJehovah ...\nJehovah ...\nJehovah ...\n\n# Chorus\nSECTION-ID: s-WyIiLCJDaG9ydXMiLDJd\nJehovah, You are the most high\nYou are the most high (x2)\nJehovah yee...\nJehovah ahhh.. (x2)\nJehovah, You are the most high\nYou are the most high (x2)\n\n# Outro\nSECTION-ID: s-WyIiLCJPdXRybyIsMF0\nNote: Ending to be decided"
     }
   ]
 }
