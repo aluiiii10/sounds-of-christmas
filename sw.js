@@ -1,4 +1,4 @@
-// V8 shell update: preserve existing offline copies and localStorage queues.
+// V9 shell update: preserve existing offline copies and localStorage queues.
 // Reuse v1's scope-specific cache so existing concert copies survive the upgrade.
 const CACHE='soc-offline-v1:'+new URL(self.registration.scope).pathname;
 const FILES=['index.html','concert.json','poster.webp','manifest.webmanifest','icon-192.png','icon-512.png','drums.json'];
